@@ -51,9 +51,9 @@ const Features = () => {
                 className={`group relative overflow-hidden rounded-2xl border bg-background p-8 min-h-[260px] flex flex-col justify-between transition-shadow hover:shadow-xl ${spans[i]}`}
               >
                 {/* Big faded number */}
-                <span className="absolute top-2 right-6 text-[5rem]  font-heading leading-none text-muted-foreground/10 select-none transition-transform duration-500 group-hover:scale-110">
+                {/* <span className="absolute top-2 right-6 text-[5rem]  font-heading leading-none text-muted-foreground/10 select-none transition-transform duration-500 group-hover:scale-110">
                   {String(i + 1).padStart(2, "0")}
-                </span>
+                </span> */}
 
                 <div className="relative w-14 h-14 rounded-xl bg-muted flex items-center justify-center transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110">
                   <Icon className="h-7 w-7 stroke-[1.25px]" />
