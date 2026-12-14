@@ -26,7 +26,7 @@ const CreateDropdown = <T extends string>({
 }: Props<T>) => {
   return (
     <Select onValueChange={(value) => onSelect?.(value as T)} value={value}>
-      <SelectTrigger className="w-full rounded-full py-7 px-4 ">
+      <SelectTrigger className="w-full rounded-xl py-7 px-4 ">
         <SelectValue placeholder={placeholder} className="" />
       </SelectTrigger>
 

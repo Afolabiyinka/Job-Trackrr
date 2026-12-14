@@ -9,9 +9,11 @@ const ListView = () => {
 
   return (
     <div className="space-y-2 rounded-md p-1 md:p-4  overflow-y-auto">
-      {data?.data.map((job) => (
-        <ListItem key={job.id} job={job} />
-      ))}
+      <div className="grid md:grid-cols-2 gap-2 w-full">
+        {data?.data.map((job) => (
+          <ListItem key={job.id} job={job} />
+        ))}
+      </div>
 
       {data?.data.length === 10 && (
         <Pagination

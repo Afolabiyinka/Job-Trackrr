@@ -134,7 +134,7 @@ const AddContact = ({ editing, title, id, contact }: AddContactProps) => {
         </Button>
       </DialogTrigger>
 
-      <DialogContent className="flex max-h-[90vh] sm:min-w-xl flex-col overflow-hidden rounded-2xl border p-0 shadow-2xl">
+      <DialogContent className="flex max-h-[90vh] sm:min-w-lg flex-col overflow-hidden rounded-2xl border p-0 shadow-2xl">
         <DialogHeader className="border-b px-7 py-6">
           <div className="flex items-center gap-3.5">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-semibold text-primary">

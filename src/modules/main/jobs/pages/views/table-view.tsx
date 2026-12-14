@@ -79,7 +79,7 @@ const TableView = () => {
               <>
                 <Search className="h-16 w-16 text-muted-foreground" />
                 <div>
-                  <h3 className="font-semibold text-lg">
+                  <h3 className="font-semibold text-lg font-heading">
                     No {activeFilter} jobs
                   </h3>
                   <p className="text-sm text-muted-foreground">

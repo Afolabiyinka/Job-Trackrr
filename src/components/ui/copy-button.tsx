@@ -29,7 +29,7 @@ export function CopyButton({ value, tooltip }: CopyButtonProps) {
       <Tooltip>
         <TooltipTrigger
           onClick={handleCopy}
-          className="group relative shadow backdrop-blur-3xl
+          className="group relative 
              h-6 w-6 stroke-2  rounded-full flex items-center justify-center transition-all duration-200 cursor-pointer p-3"
         >
           <AnimatePresence mode="wait">

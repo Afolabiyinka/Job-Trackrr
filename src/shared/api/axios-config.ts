@@ -1,5 +1,5 @@
 import axios, { AxiosError, type InternalAxiosRequestConfig } from "axios";
-import { prodEndpoint } from "./api-data";
+import { prodEndpoint, } from "./api-data";
 
 export const apiClient = axios.create({
    baseURL: prodEndpoint,
