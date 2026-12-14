@@ -79,7 +79,7 @@ const DesktopNav = () => {
                   <Avatar size="lg">
                     <AvatarImage></AvatarImage>
                     <AvatarFallback>
-                      {user?.username?.[0] ?? <UserRound className="size-4" />}
+                      <UserRound className="size-4" />
                     </AvatarFallback>
                   </Avatar>
                 </DropdownMenuTrigger>

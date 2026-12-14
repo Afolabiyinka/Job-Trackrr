@@ -14,7 +14,7 @@ const StatsCard = ({ summary }: { summary: DashboardSummary }) => {
             {todaysDate}
           </p>
           <h1 className="mt-1 font-heading text-2xl font-semibold tracking-tight sm:text-3xl">
-            Your job search
+            Your Job search
           </h1>
         </div>
         <p className="text-sm text-muted-foreground">

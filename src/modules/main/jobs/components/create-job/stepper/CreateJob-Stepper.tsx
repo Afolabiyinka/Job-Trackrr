@@ -90,7 +90,7 @@ const CreateJobStepper = ({
         </Button>
       </DialogTrigger>
 
-      <DialogContent className="flex flex-col  p-1 overflow-hidden sm:w-3xl">
+      <DialogContent className="flex flex-col  p-1 overflow-hidden sm:max-w-xl">
         <DialogHeader className="px-6 pt-6 pb-0">
           <DialogTitle className="text-lg font-bold">{title}</DialogTitle>
           <DialogDescription>

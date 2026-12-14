@@ -73,7 +73,7 @@ const JobPage = () => {
         <div className="flex shrink-0 items-center gap-2">
           <CreateJobStepper
             title="Edit"
-            icon={<Pencil aria-hidden="true" size={14} />}
+            icon={<Pencil aria-hidden="true" className="size-4" />}
             editing
             id={job.id}
             variant="secondary"

@@ -64,7 +64,7 @@ const Results = () => {
   return (
     <div>
       <div className="p-3 flex justify-start md:justify-between items-center flex-col md:flex-row gap-3">
-        <span className=" flex items-center gap-3 shadow border p-2 px-4 rounded-full">
+        <span className=" flex items-center gap-3 p-2 px-4 rounded-xl">
           <ScoreCircle score={analysis?.suggestions.data.score || 0} />
           <p className="text-2xl  tracking-tight font-heading">Resume score</p>
         </span>
