@@ -95,7 +95,7 @@ const Login = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-3 w-full">
+        <div className="grid md:grid-cols-2 gap-3 w-full">
           <div className="w-full flex justify-center [&>div]:w-full [&>div>iframe]:!w-full">
             {googleLoading ? (
               <span className="h-10 w-full rounded-full border border-border flex justify-center items-center">
